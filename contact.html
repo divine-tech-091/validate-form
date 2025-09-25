@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>contact form</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="main-container">
+      <div class="sub-container">
+        <div class="content">
+          <h2>Contact Us</h2>
+        </div>
+        <form>
+          <div class="names">
+            <div class="form_group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" required>
+            </div>
+
+            <div class="form_group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" required>
+            </div>
+          </div>
+
+            <div class="form_group">
+              <label for="email">Email</label>
+              <input type="text" id="email" required>
+            </div>
+            <div class="form_group">
+              <label for="password">Password</label>
+              <input type="text" id="password" required>
+            </div>
+
+            <div class="form_group">
+              <label for="fname">Quantity Type </label>
+              <div class="sub-form">
+              <div>
+                 <input type="radio" id="radio" required>
+                 <label>General Enquiry</label>
+              </div>
+           
+              <div>
+                 <input type="radio" id="radio" required>
+                 <label>Support Request</label>
+              </div>
+              </div>
+            </div>
+
+            <div class="form_group">
+              <label for="fname">Message</label>
+               <textarea id="Message" required></textarea>
+            </div>
+
+            <div class="form_group">
+              <input type="checkbox" id="check">
+              <label class="check-label">I consent to being contacted by the team</label>
+            </div>
+            
+            <button>Submit</button>
+        </form>
+      </div>
+    </div>
+</body>
+</html>
